@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  baseProfile="tiny-ps"
+  version="1.2"
+  width="400"
+  height="400"
+  viewBox="0 0 400 400"
+  fill="none"
+>
+  <title>Salus CM Inc.</title>
+  <desc>
+    Salus provides cloud-based case management that enables organizations
+    delivering social services to better track, act, and report on their
+    mission-driven work.
+  </desc>
+  <!--
+    <metadata
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+      xmlns:cc="http://creativecommons.org/ns#"
+      xmlns:dc="http://purl.org/dc/elements/1.1/"
+    >
+      <rdf:RDF>
+        <cc:Work rdf:about="">
+          <dc:format>image/svg+xml</dc:format>
+          <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+          <dc:title>Salus CM Inc.</dc:title>
+          <dc:date>2023-07-05</dc:date>
+          <dc:creator>
+            <cc:Agent>
+              <dc:title>Carballo, Lorena, 1989-</dc:title>
+            </cc:Agent>
+          </dc:creator>
+          <dc:rights rdf:about="https://salus-cm.care/#license">
+            <cc:Agent>
+              <dc:title>Salus CM Inc.</dc:title>
+              <dc:date>2023</dc:date>
+            </cc:Agent>
+          </dc:rights>
+          <cc:license rdf:resource="https://salus-cm.care/#license"/>
+          <dc:publisher>
+            <cc:Agent>
+              <dc:title>Salus CM Inc.</dc:title>
+            </cc:Agent>
+          </dc:publisher>
+          <dc:identifier xsi:type="dcterms:URI">https://salus-cm.care/images/care-salus-cm-logo.svg</dc:identifier>
+          <dc:source xsi:type="dcterms:URI">https://salus-cm.care/images/care-salus-cm-logo.svg</dc:source>
+          <dc:description>Salus CM Inc. logo of a stylized butterfly.</dc:description>
+          <dc:contributor>
+            <cc:Agent>
+              <dc:title>LeJacq, Jean Pierre, 1958-</dc:title>
+            </cc:Agent>
+          </dc:contributor>
+        </cc:Work>
+      </rdf:RDF>
+    </metadata>
+  -->
+
+  <g transform="matrix(0.98522167,0,0,0.98522167,0.35308717,3.006132)">
+    <path
+      d="M 203.28,346.84 156.56,311.15 203.12,163.57 Z"
+      fill="url(#lg0)"
+    />
+    <path
+      d="M 51.1699,43.87 169.01,321.1 203.12,163.57 V 146.2 l -8.69,-10.54 z"
+      fill="url(#lg1)"
+    />
+    <path
+      d="m 128.54,364.83 -71.6399,-63.57 -1.55,-85.9 57.5499,-26.26 56.11,132 z"
+      fill="url(#lg2)"
+    />
+    <path
+      d="M 51.17,43.87 0,42 v 101.1 l 67.06,66.91 45.84,-20.91 z"
+      fill="url(#lg3)"
+    />
+    <path
+      d="m 195.73,137.24 -86.6,43 1.66,3.91 z"
+      fill="#a367d0"
+    />
+    <path
+      d="M 22.79,120.17 5.47,148.55 0,143.1 Z"
+      fill="#3eccc2"
+    />
+    <path
+      d="M 202.95,346.83 249.67,311.14 203.11,163.56 Z"
+      fill="url(#lg4)"
+    />
+    <path
+      d="M 355.06,43.86 237.23,321.09 203.11,163.56 v -17.37 l 8.69,-10.54 z"
+      fill="url(#lg5)"
+    />
+    <path
+      d="m 277.69,364.82 71.64,-63.57 1.55,-85.9 -57.55,-26.26 -56.1,132 z"
+      fill="url(#lg6)"
+    />
+    <path
+      d="M 355.06,43.86 406.23,42 V 143.09 L 339.17,210 293.33,189.09 Z"
+      fill="url(#lg7)"
+    />
+    <path
+      d="m 210.5,137.23 86.6,43 -1.66,3.91 z"
+      fill="#a367d0"
+    />
+    <path
+      d="m 383.44,120.16 17.33,28.38 5.46,-5.45 z"
+      fill="#3eccc2"
+    />
+  </g>
+
+  <defs>
+    <linearGradient
+      id="lg0"
+      x1="179.92"
+      y1="346.84"
+      x2="179.92"
+      y2="163.57001"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#9c5ad4"/>
+      <stop offset="1" stop-color="#040428"/>
+    </linearGradient>
+
+    <linearGradient
+      id="lg1"
+      x1="51.169899"
+      y1="182.49001"
+      x2="203.12"
+      y2="182.49001"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#9250cc"/>
+      <stop offset="1" stop-color="#d28dff"/>
+    </linearGradient>
+
+    <linearGradient
+      id="lg2"
+      x1="169.00999"
+      y1="276.95999"
+      x2="55.350101"
+      y2="276.95999"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#583486"/>
+      <stop offset="1" stop-color="#3eccc2"/>
+    </linearGradient>
+
+    <linearGradient
+      id="lg3"
+      x1="112.9"
+      y1="126.01"
+      x2="0"
+      y2="126.01"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#583486"/>
+      <stop offset="1" stop-color="#3eccc2"/>
+    </linearGradient>
+
+    <linearGradient
+      id="lg4"
+      x1="226.31"
+      y1="346.82999"
+      x2="226.31"
+      y2="163.56"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#9c5ad4"/>
+      <stop offset="1" stop-color="#040428"/>
+    </linearGradient>
+
+    <linearGradient
+      id="lg5"
+      x1="355.06"
+      y1="182.48"
+      x2="203.11"
+      y2="182.48"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#9250cc"/>
+      <stop offset="1" stop-color="#d28dff"/>
+    </linearGradient>
+
+    <linearGradient
+      id="lg6"
+      x1="237.23"
+      y1="276.95001"
+      x2="350.88"
+      y2="276.95001"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#a367d0"/>
+      <stop offset="1" stop-color="#3eccc2"/>
+    </linearGradient>
+
+    <linearGradient
+      id="lg7"
+      x1="293.32999"
+      y1="126"
+      x2="406.23001"
+      y2="126"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#a367d0"/>
+      <stop offset="1" stop-color="#3eccc2"/>
+    </linearGradient>
+  </defs>
+</svg>

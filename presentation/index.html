@@ -1,0 +1,1100 @@
+<!DOCTYPE html PUBLIC
+  "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"
+>
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title>Sustainable Open Source Software for Social Services - Primero</title>
+
+    <!-- metadata -->
+    <meta name="generator" content="S5" />
+    <meta name="version" content="S5 1.1" />
+    <meta name="presdate" content="20260617" />
+    <meta name="author" content="Jean Pierre LeJacq" />
+    <meta name="company" content="Quoin Inc" />
+    <!-- configuration parameters -->
+    <meta name="defaultView" content="slideshow" />
+    <meta name="controlVis" content="hidden" />
+    <!-- style sheet links -->
+    <link rel="stylesheet" href="ui/default/slides.css" type="text/css" media="projection" id="slideProj" />
+    <link rel="stylesheet" href="ui/default/outline.css" type="text/css" media="screen" id="outlineStyle" />
+    <link rel="stylesheet" href="ui/default/print.css" type="text/css" media="print" id="slidePrint" />
+    <link rel="stylesheet" href="ui/default/opera.css" type="text/css" media="projection" id="operaFix" />
+
+    <style type="text/css">
+      /*
+       * pretty.css sets body{font-size:2em} which at 1024x768 gives only
+       * ~576px of usable content height.  Drop to 1.5em and tighten spacing
+       * so slides fit without overflow.
+       */
+      html  { background: #FFF; }
+      body  { font-size: 1.5em; background: transparent !important; }
+      div#header { background: transparent; }
+      div#footer { background: transparent; }
+      body::before {
+        content: '';
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: url(ui/default/bodybg.svg) -16px 0 no-repeat;
+        opacity: 0.25;
+        pointer-events: none;
+        z-index: -1;
+      }
+
+      /* pretty.css li margin-top is 0.75em — far too tall at this scale */
+      .slide li        { margin-top: 0.25em; }
+      .slide ul ul li  { margin: 0.05em; }
+
+      .slide dt { font-weight: bold; }
+
+      /* compact paragraphs */
+      .slide p  { margin: 0.15em 0; }
+
+      /* pretty.css pre is already 70%; push lower and tighten line-height */
+      .slide pre {
+        font-size: 56% !important;
+        line-height: 1.15;
+        margin: 0.2em 0 0.3em 0.3em;
+      }
+
+      /* tables */
+      table           { width: 100%; border-collapse: collapse; font-size: 74%; }
+      td, th          { border: 1px solid #999; padding: 2px 5px; vertical-align: top; }
+      th              { background: #334; color: #fff; }
+
+      /* comparison cells */
+      .yes   { color: #060; font-weight: bold; }
+      .no    { color: #900; font-weight: bold; }
+      .maybe { color: #850; font-weight: bold; }
+
+      /* floated images */
+      img.fr { float: right; margin: 0 0 0.3em 0.6em; }
+
+      /* warning text */
+      .warn  { color: #900; font-weight: bold; }
+
+      /* key-concept highlight box */
+      .keybox {
+        border: 2px solid #446;
+        background: #eef;
+        padding: 0.2em 0.5em;
+        margin: 0.3em 0 0;
+        font-size: 88%;
+      }
+
+      /* ── Flow diagram (CSS/HTML, no SVG) ────────────────── */
+      .flow-diagram { width: 100%; }
+      .flow-step {
+        display: flex; align-items: center;
+        background: #fff4e8;
+        border: 1.5px solid #c05000; border-left: 5px solid #c05000;
+        border-radius: 3px; padding: 2px 5px; font-size: 86%; line-height: 1.4;
+      }
+      .flow-boot { background: #f5f5f5 !important; border-color: #bbb !important; }
+      .flow-arrow { text-align: center; color: #c05000; font-size: 80%; line-height: 1.1; padding: 0; }
+      .flow-n  { min-width: 22px; font-weight: bold; color: #c05000; text-align: center; margin-right: 4px; }
+      .flow-boot .flow-n  { color: #888; }
+      .flow-t  { font-weight: bold; color: #333; min-width: 150px; padding-right: 6px; }
+      .flow-d  { flex: 1; color: #555; }
+      .flow-p  { min-width: 70px; text-align: right; color: #c05000; font-weight: bold; }
+      .flow-pn { color: #aaa !important; font-weight: normal !important; }
+
+      /* Quotes slide two-column portrait layout */
+      table.qt { width: 100%; border-collapse: collapse; }
+      table.qt td { border: none !important; padding: 0 1em !important;
+                    text-align: center; vertical-align: top; width: 50%; }
+    </style>
+
+    <!-- S5 JS -->
+    <script src="ui/default/slides.js" type="text/javascript"></script>
+  </head>
+
+  <body>
+    <div class="layout">
+      <div id="controls"><!-- DO NOT EDIT --></div>
+      <div id="currentSlide"><!-- DO NOT EDIT --></div>
+      <div id="header"></div>
+      <div id="footer">
+        <h1>Salus CM | 2026-jun-14</h1>
+        <h2>Sustainable Open Source Software for Social Services - Primero</h2>
+      </div>
+    </div>
+
+
+    <div class="presentation">
+
+      <div class="slide">
+        <h1>
+          Sustainable Open Source Software for Social Services - Primero
+        </h1>
+        <h2>SouthEast LinuxFest 2026</h2>
+        <h3>Jean Pierre LeJacq</h3>
+        <h4>Salus CM</h4>
+      </div>
+
+
+      <div class="slide">
+        <h1>About</h1>
+
+        <p>
+          Jean Pierre is co-founder and CTO of Salus CM, a SaaS based case
+          management system built on the open source Primero project. He also
+          volunteers for local Charlotte non-profits partnering with
+          Apparo. He's been presenting at SELF for many years.
+        </p>
+
+        <br/>
+
+        <address>
+          <p>
+            Jean Pierre LeJacq
+          </p>
+          <p>
+            Salus CM
+          </p>
+          <p>Hurt Hub @ Davidson, DAVIDSON, NC</p>
+          <p>mailto:jeanpierre.lejacq@salus-cm.care</p>
+          <p>https://linkedin.com/in/jean-pierre-lejacq</p>
+        </address>
+
+        <img class="fr" src="qi-jplejacq-contact-qrcode.svg" style="width:18%; float:right; margin-top:-6em;" alt="Contact QR code" />
+      </div>
+
+
+      <div class="slide">
+        <h1>Outline</h1>
+
+        <ul>
+          <li>What is Primero and case management?</li>
+          <li>History of Primero</li>
+          <li>Primero as a Digital Public Good</li>
+          <li>What distinguishes social services OSS?</li>
+          <li>Why OSS for social services fails</li>
+          <li>Key factors for sustainability</li>
+        </ul>
+      </div>
+
+
+      <div class="slide">
+        <h1>What is Primero?</h1>
+
+        <p>
+          Primero is a general purpose open source case and incident management
+          system for social services.
+        </p>
+
+        <img class="fr" src="org-primero-minimal-logo.webp" style="width:20%;" alt="Primero" />
+
+        <ul>
+          <li>
+            <strong>Open source, AGPL v3</strong> &#8212; copyleft
+          </li>
+
+          <li>
+            <strong>Privacy-first</strong> &#8212; role-based access, consent
+            tracking, audit log, data minimization
+          </li>
+
+          <li>
+            <strong>Three builtin modules</strong> &#8212; Child Protection,
+            Gender-Based Violence, and Monitoring and Reporting Mechanism but
+            extensible
+          </li>
+
+          <li>
+            <strong>Low-bandwidth and offline capable</strong> &#8212; designed
+            for field use in crisis zones
+          </li>
+
+          <li>
+            <strong>Flexible deployment</strong> &#8212; self-hosted in-country
+            or managed SaaS
+          </li>
+
+          <li>
+            <strong>Field-proven</strong> &#8212; 10+ years; 40+ countries;
+            UNICEF, IRC, UNHCR, IOM, and 50+ NGOs
+          </li>
+        </ul>
+      </div>
+
+
+      <div class="slide">
+        <h1>What is Case Management?</h1>
+
+        <p>
+          A structured process for supporting vulnerable individuals across
+          time, workers, and agencies:
+        </p>
+
+        <table>
+          <tr>
+            <th>Stage</th><th>What happens</th>
+          </tr>
+
+          <tr>
+            <td>Intake</td>
+            <td>
+              Individual identified; consent recorded; initial profile created
+            </td>
+          </tr>
+
+          <tr>
+            <td>Assessment</td>
+            <td>Needs, risks, and strengths evaluated</td>
+          </tr>
+
+          <tr>
+            <td>Planning</td>
+            <td>Services and referrals agreed with the individual</td>
+          </tr>
+
+          <tr>
+            <td>Service delivery</td>
+            <td>
+              Actions tracked; appointments, referrals, interventions logged
+            </td>
+          </tr>
+
+          <tr>
+            <td>Follow-up</td>
+            <td>
+              Progress reviewed; plan revised as needs change
+            </td>
+          </tr>
+
+          <tr>
+            <td>Closure</td>
+            <td>Case closed with outcome recorded</td>
+          </tr>
+        </table>
+
+        <div class="keybox">
+          Privacy is a high priority: names, locations, and trauma records for
+          children, GBV survivors, and refugees require the highest protection.
+        </div>
+      </div>
+
+
+      <div class="slide">
+        <h1>What is Case Management?</h1>
+
+        <img src="org-primero-home-screen.png" alt="Primero Screen Shot" />
+      </div>
+
+
+      <div class="slide">
+        <h1>Who Uses Primero?</h1>
+
+        <table>
+          <tr><th>Organization</th><th>Role</th><th>Module</th></tr>
+          <tr>
+            <td>UNICEF</td>
+            <td>Primary steward and largest deployer</td>
+            <td>Child Protection, MRM</td>
+          </tr>
+          <tr>
+            <td>IRC (International Rescue Committee)</td>
+            <td>Co-founder; major GBV implementer</td>
+            <td>GBV, Child Protection</td>
+          </tr>
+          <tr>
+            <td>UNHCR</td>
+            <td>Refugee case management</td>
+            <td>Child Protection</td>
+          </tr>
+          <tr>
+            <td>IOM</td>
+            <td>Migrant protection</td>
+            <td>Child Protection</td>
+          </tr>
+          <tr>
+            <td>Save the Children, NRC, 50+ NGOs</td>
+            <td>Country-level implementers</td>
+            <td>All modules</td>
+          </tr>
+        </table>
+
+        <p>Active in <strong>40+ countries</strong>: Syria, DRC, South Sudan, Ethiopia,
+           Ukraine, Jordan, Bangladesh, and more.</p>
+
+        <p><strong>Modules:</strong> Child Protection &#8212; Gender-Based Violence (GBV) &#8212;
+           Monitoring and Reporting Mechanism (MRM)</p>
+      </div>
+
+
+      <div class="slide">
+        <h1>History of Primero</h1>
+
+        <table>
+          <tr><th>Year</th><th>Milestone</th></tr>
+
+          <tr>
+            <td>2012</td>
+            <td>
+              Envision a new open-source approach, a radical departure for the
+              UN.
+            </td>
+          </tr>
+
+          <tr>
+            <td>2013</td>
+            <td>UNICEF and IRC begin joint development; child protection focus</td>
+          </tr>
+          <tr>
+            <td>2014</td>
+            <td>First pilot deployments in Syria and DRC</td>
+          </tr>
+          <tr>
+            <td>2017</td>
+            <td>v1.x production release; multi-country rollout begins</td>
+          </tr>
+          <tr>
+            <td>2019</td>
+            <td>v2 rewrite: Rails API backend + React frontend; GBV module added</td>
+          </tr>
+          <tr>
+            <td>2021</td>
+            <td>Listed on the Digital Public Goods Registry</td>
+          </tr>
+          <tr>
+            <td>2022</td>
+            <td>MRM module launched; 30+ active country deployments</td>
+          </tr>
+          <tr>
+            <td>2024</td>
+            <td>40+ countries; Primero Network established as governance body</td>
+          </tr>
+
+          <tr>
+          </tr>
+        </table>
+      </div>
+
+
+      <div class="slide">
+        <h1>Conception of open-source as an alternative</h1>
+
+        <img class="fr" src="org-primero-mactavish-robert.webp" style="width:40%;" alt="Primero" />
+
+        <ul>
+          <li>
+            Brain child of Robert MacTavish, the &#8220;Godfather&#8221; of
+            Primero at UNICEF
+          </li>
+          <li>
+            The old UN model: each project custom-built by consultants &#8212;
+            siloed, under-resourced, and invariably abandoned
+          </li>
+          <li>
+            His inversion: build on RapidFTR (NYU) and RapidSMS (Columbia),
+            then share openly across all UNICEF teams and partners
+          </li>
+          <li>
+            The UN has since institutionalized this vision through the
+            Digital Public Good Alliance
+          </li>
+        </ul>
+      </div>
+
+
+      <div class="slide">
+        <h1>
+          First Deployments: Trial By Fire
+        </h1>
+
+        <table class="qt">
+          <tr>
+            <td>
+              <img
+                src="wikimedia-sierra-leone-ebola-2014.jpeg"
+                style="width:60%;"
+                alt="Nigerian doctors trained by the WHO on the use of personal protective equipment"
+              />
+
+              <p><strong>Sierra Leone, 2014</strong></p>
+              <p>
+                MSF and partner teams used Primero to track contacts and case
+                histories during the outbreak response, where data security and
+                chain-of-custody were critical for containment.
+              </p>
+            </td>
+
+            <td>
+              <img src="wikimedia-zaatari-aerial-2013.jpg"
+                   style="width:100%;" alt="Za'atri refugee camp aerial view, Jordan 2013" />
+
+              <p><strong>Syria, 2013&#8211;2014</strong></p>
+              <p>
+                Za&#8217;atri camp, Jordan &#8212; 150,000 Syrian refugees at
+                peak.  IRC field workers used Primero to track unaccompanied
+                children and GBV survivors across the camp and border crossings.
+              </p>
+
+              <p style="font-size:60%; color:#666;">
+              U.S. Dept. of State, public domain</p>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+
+      <div class="slide">
+        <h1>What are Digital Public Goods?</h1>
+
+        <p>
+          Defined by the UN Secretary-General&#8217;s Roadmap for Digital
+          Cooperation (2020); administered by the <strong>DPG Alliance</strong>
+          (UNICEF, Norway, iSPIRT, Sierra Leone, and others):
+        </p>
+
+        <blockquote>
+          <p> &#8220;Open source software, open data, open AI models, open
+          standards, and open content that adhere to privacy and other
+          applicable laws and best practices, do no harm, and help attain the UN
+          Sustainable Development Goals.&#8221;
+          </p>
+        </blockquote>
+
+        <ul>
+          <li>
+            Formal registry at <a
+            href="https://digitalpublicgoods.net">digitalpublicgoods.net</a>
+            &#8212; 70+ software projects listed as of 2025
+          </li>
+
+          <li>
+            Endorsed by the UN, bilateral donors, and governments
+          </li>
+
+          <li>
+            Unlocks specific funding streams and procurement frameworks
+          </li>
+        </ul>
+      </div>
+
+
+      <div class="slide">
+        <h1>The DPG Standard &#8212; 9 Indicators</h1>
+
+        <table>
+          <tr><th>#</th><th>Indicator</th><th>What it requires</th></tr>
+
+          <tr>
+            <td>1</td>
+            <td>
+              Relevance to <abbr title="sustainable development
+              goal">SDG</abbr>s
+            </td>
+            <td>
+D              Documented contribution to one or more SDGs
+            </td>
+          </tr>
+
+          <tr><td>2</td><td>Open license</td><td>OSI-approved license (software); CC BY or equivalent (content)</td></tr>
+          <tr><td>3</td><td>Clear ownership</td><td>Documented ownership and intellectual property rights</td></tr>
+          <tr><td>4</td><td>Platform independence</td><td>No vendor lock-in; runs without proprietary dependencies</td></tr>
+          <tr><td>5</td><td>Documentation</td><td>Installation, deployment, and usage docs publicly available</td></tr>
+          <tr><td>6</td><td>Data extraction</td><td>Mechanism to export data in a non-proprietary format</td></tr>
+          <tr><td>7</td><td>Privacy &amp; applicable laws</td><td>Documented approach to privacy and data protection</td></tr>
+          <tr><td>8</td><td>Standards &amp; best practices</td><td>Adherence to relevant technical and sector standards</td></tr>
+          <tr><td>9</td><td>Do no harm by design</td><td>Risk assessment for misuse; safeguards documented</td></tr>
+        </table>
+      </div>
+
+
+      <!-- 11 -->
+      <div class="slide">
+        <h1>Primero as a Digital Public Good</h1>
+
+        <p>Listed on the DPG Registry since <strong>2021</strong>.</p>
+
+        <table>
+          <tr><th>DPG Indicator</th><th>Primero</th></tr>
+          <tr><td>SDG relevance</td><td>SDG 16 (Peace, Justice, Strong Institutions); SDG 3 (Good Health)</td></tr>
+          <tr><td>License</td><td>AGPL v3 &#8212; copyleft; network deployments must publish modifications</td></tr>
+          <tr><td>Ownership</td><td>UNICEF holds copyright; community contributions via CLA</td></tr>
+          <tr><td>Platform independence</td><td>Runs on any Linux server; Docker images published</td></tr>
+          <tr><td>Documentation</td><td>primero.org; GitHub wiki; country implementation guides</td></tr>
+          <tr><td>Data extraction</td><td>Full JSON/CSV export; open API</td></tr>
+          <tr><td>Privacy</td><td>Consent tracking, data minimization, role-based access, audit log</td></tr>
+          <tr><td>Do no harm</td><td>Risk framework for re-identification; security disclosure policy</td></tr>
+        </table>
+
+        <div class="keybox">
+          Country data sovereignty: each deployment is in-country &#8212;
+          no centralised cloud holds cross-border child or GBV records.
+        </div>
+      </div>
+
+
+      <!-- 12 -->
+      <div class="slide">
+        <h1>Why DPG Status Matters</h1>
+
+        <ul>
+          <li>
+            <strong>Funding access</strong> &#8212; Norway, UK (FCDO), EU, and
+            USAID (<em>RIP</em>) have explicit DPG funding streams; procurement rules favour
+            DPG-listed software
+          </li>
+          <li>
+            <strong>Government procurement</strong> &#8212; in-country ministries
+            can procure Primero without a competitive tender in many jurisdictions
+          </li>
+          <li>
+            <strong>Credibility signal</strong> &#8212; third-party verification
+            of open standards, privacy, and do-no-harm commitment
+          </li>
+          <li>
+            <strong>Differentiates from proprietary vendors</strong> &#8212;
+            demonstrates sovereignty and no vendor lock-in
+          </li>
+          <li>
+            <strong>Community trust</strong> &#8212; implementing NGOs know the
+            project has been independently assessed
+          </li>
+        </ul>
+
+        <div class="keybox">
+          DPG status is increasingly a prerequisite for bilateral aid funding,
+          not just a nice-to-have badge.
+        </div>
+      </div>
+
+
+      <div class="slide">
+        <h1>DPG isn't sufficient</h1>
+
+        <p>
+          DPG doesn't cover project governance. This is a clear gap that other
+          frameworks such as the Linux Foundation's <a
+          href="https://chaoss.community/"><abbr title="Community Health
+          Analytics in Open Source Software">CHAOSS</abbr></a> initiative
+          specifically target.
+        </p>
+
+        <ul>
+          <li>
+            Primero has always had very strong governance, with a board
+            compromised of all major stakeholders.
+          </li>
+
+          <li>
+            Active community engagement including annual conferences.
+          </li>
+
+          <li>
+            Strong commitment to multiple vendors to prevent lock-in.
+          </li>
+        </ul>
+
+        <div class="keybox">
+          This has been a key aspect to the success of Primero.
+        </div>
+      </div>
+
+
+      <!-- 13 -->
+      <div class="slide">
+        <h1>What Distinguishes Social Services OSS?</h1>
+
+        <table>
+          <tr><th>Dimension</th><th>Typical OSS project</th><th>Social services OSS</th></tr>
+          <tr>
+            <td>Failure cost</td>
+            <td>Inconvenience</td>
+            <td class="warn">Vulnerable people go unserved</td>
+          </tr>
+          <tr>
+            <td>Privacy bar</td>
+            <td>Standard GDPR compliance</td>
+            <td class="warn">Child records, GBV cases &#8212; no commercial equivalent</td>
+          </tr>
+          <tr>
+            <td>Deployment environment</td>
+            <td>Cloud or well-resourced office</td>
+            <td>Low-bandwidth field offices, crisis zones</td>
+          </tr>
+          <tr>
+            <td>End users</td>
+            <td>Technical workers</td>
+            <td>Social workers with minimal IT training</td>
+          </tr>
+          <tr>
+            <td>Deployers</td>
+            <td>Tech companies, startups</td>
+            <td>NGOs and government ministries</td>
+          </tr>
+          <tr>
+            <td>Revenue model</td>
+            <td>SaaS subscriptions, support contracts</td>
+            <td class="warn">None &#8212; beneficiaries cannot pay</td>
+          </tr>
+        </table>
+
+        <div class="keybox">
+          Attracting highly skilled technical contributors is a unique challenge.
+        </div>
+      </div>
+
+
+      <!-- 14 -->
+      <div class="slide">
+        <h1>The Sustainability Challenge</h1>
+
+        <p>Grant funding is the dominant model &#8212; and it is structurally broken for maintenance:</p>
+
+        <ul>
+          <li>
+            <strong>Episodic</strong> &#8212; grants fund discrete deliverables
+            by a deadline; maintenance is continuous
+          </li>
+          <li>
+            <strong>Feature-oriented</strong> &#8212; donors fund new features,
+            not bug fixes, security patches, or infrastructure upgrades
+          </li>
+          <li>
+            <strong>Short-term</strong> &#8212; 1&#8211;3 year cycles vs.
+            software that must run for decades
+          </li>
+          <li>
+            <strong>No subscription revenue</strong> &#8212; the people the
+            software serves cannot pay; NGO budgets are not IT budgets
+          </li>
+          <li>
+            <strong>Volunteer ceiling</strong> &#8212; volunteers can build
+            but cannot sustain a production system used in crisis zones
+          </li>
+        </ul>
+
+        <div class="keybox">
+          The pattern: funded to build, deployed, then quietly abandoned.
+          &#8220;Abandonware&#8221; in child protection is not an abstraction &#8212;
+          it puts people at risk.
+        </div>
+      </div>
+
+
+      <!-- 15 -->
+      <div class="slide">
+        <h1>Why OSS Projects for Social Services Fail</h1>
+
+        <table>
+          <tr><th>Pattern</th><th>Consequence</th></tr>
+          <tr>
+            <td>Single institutional champion</td>
+            <td>Bus factor = 1; project collapses when champion leaves</td>
+          </tr>
+          <tr>
+            <td>Grants fund features only</td>
+            <td>Security debt accumulates; no maintenance budget</td>
+          </tr>
+          <tr>
+            <td>Each NGO forks for local needs</td>
+            <td>Fragmentation; shared investment evaporates</td>
+          </tr>
+          <tr>
+            <td>Volunteer-only governance</td>
+            <td>Burnout; loss of institutional knowledge</td>
+          </tr>
+          <tr>
+            <td>No commercial ecosystem</td>
+            <td>No path to revenue for ongoing engineering</td>
+          </tr>
+          <tr>
+            <td>Closed governance by one funder</td>
+            <td>Community distrust; competing forks</td>
+          </tr>
+        </table>
+
+        <div class="keybox">
+          Primero has faced every one of these pressures &#8212; and deliberately
+          designed against each one.
+        </div>
+      </div>
+
+
+      <!-- 16 -->
+      <div class="slide">
+        <h1>Key Factors for Sustainability</h1>
+
+        <p>What separates projects that survive from those that do not:</p>
+
+        <dl>
+          <dt>Institutional stewardship</dt>
+          <dd>A credible anchor institution that owns the product vision across grant cycles</dd>
+
+          <dt>Diversity of funding sources</dt>
+          <dd>Multiple streams covering development, deployment, and maintenance</dd>
+
+          <dt>Expanding user base</dt>
+          <dd>Growing existing user types and attracting new ones</dd>
+
+          <dt>Active community and governance</dt>
+          <dd>Transparent, inclusive governance that prevents capture by any one funder</dd>
+        </dl>
+      </div>
+
+
+      <!-- 17 -->
+      <div class="slide">
+        <h1>Stewardship and Sponsorship</h1>
+
+        <p>
+          A <strong>steward</strong> is more than a funder &#8212; they own the
+          product vision and provide continuity across grant cycles.
+        </p>
+
+        <ul>
+          <li>Sets and publishes the roadmap</li>
+          <li>Arbitrates disputes and pull request decisions</li>
+          <li>Maintains the security disclosure process</li>
+          <li>Attracts funders through institutional credibility</li>
+          <li>Absorbs maintenance costs no grant will cover</li>
+        </ul>
+
+        <p>Comparable models: Linux Foundation, Apache Software Foundation, UNICEF</p>
+
+        <div class="keybox">
+          Critical constraint: the steward must serve the community,
+          not capture it. Open governance is the safeguard.
+        </div>
+      </div>
+
+
+      <!-- 18 -->
+      <div class="slide">
+        <h1>UNICEF as Primary Steward</h1>
+
+        <ul>
+          <li>
+            <strong>Authentic mission alignment</strong> &#8212; child protection
+            is UNICEF&#8217;s core mandate, not a side project
+          </li>
+          <li>
+            <strong>Largest user</strong> &#8212; UNICEF field offices run
+            Primero in 40+ countries; they feel every bug in production
+          </li>
+          <li>
+            <strong>Global reach</strong> &#8212; operational presence in
+            190 countries enables mandate-driven adoption
+          </li>
+          <li>
+            <strong>Core engineering team</strong> &#8212; funded from
+            institutional budget, not grant-to-grant
+          </li>
+          <li>
+            <strong>Donor credibility</strong> &#8212; bilateral governments
+            and private foundations trust UNICEF to steward funds responsibly
+          </li>
+          <li>
+            <strong>Government access</strong> &#8212; can negotiate data
+            sovereignty and in-country hosting agreements that NGOs cannot
+          </li>
+        </ul>
+      </div>
+
+
+      <!-- 19 -->
+      <div class="slide">
+        <h1>Diversity of Funding Sources</h1>
+
+        <table>
+          <tr>
+            <th>Source</th>
+            <th>What they fund</th>
+            <th>Example</th>
+          </tr>
+          <tr>
+            <td>UN agencies</td>
+            <td>Core development; global deployment</td>
+            <td>UNICEF, UNHCR</td>
+          </tr>
+          <tr>
+            <td>Bilateral donors</td>
+            <td>New modules; country rollouts; capacity building</td>
+            <td>USAID (<em>RIP</em>), UK FCDO, Norway</td>
+          </tr>
+          <tr>
+            <td>Private foundations</td>
+            <td>Innovation; research; pilots</td>
+            <td>Gates Foundation, MacArthur</td>
+          </tr>
+          <tr>
+            <td>In-country governments</td>
+            <td>Localization; in-country hosting; national scale</td>
+            <td>Ministry of Social Welfare</td>
+          </tr>
+          <tr>
+            <td>Commercial SaaS providers</td>
+            <td>Engineering capacity; ongoing maintenance support</td>
+            <td>Salus CM</td>
+          </tr>
+        </table>
+
+        <div class="keybox">
+          Rule of thumb: no single source should exceed 30% of the
+          project&#8217;s total budget. Concentration is a vulnerability.
+        </div>
+      </div>
+
+
+      <!-- 20 -->
+      <div class="slide">
+        <h1>Why Diverse Funding Matters</h1>
+
+        <ul>
+          <li>
+            <strong>No single point of failure</strong> &#8212; when a bilateral
+            donor exits (political cycle, budget cut), the project survives
+          </li>
+          <li>
+            <strong>Full lifecycle coverage</strong> &#8212; different funders
+            cover development vs. deployment vs. maintenance; grants alone
+            cannot cover all three
+          </li>
+          <li>
+            <strong>Prevents capture</strong> &#8212; a single dominant funder
+            can redirect the roadmap toward their priorities; diversity
+            provides checks
+          </li>
+          <li>
+            <strong>Signals credibility</strong> &#8212; a project with ten
+            funders is demonstrably more credible than one with one;
+            new funders follow existing ones
+          </li>
+
+          <li>
+            <strong>Political resilience</strong> &#8212; USAID shutdown in
+            early 2025 demonstrates the risk of concentration; Primero's
+            multi-source model absorbed the shock
+          </li>
+        </ul>
+      </div>
+
+
+      <div class="slide">
+        <h1>Expanding Mission</h1>
+
+        <p>
+          Primero originally target "market" was child protection in a very
+          broad sense but it was designed from the beginning to be flexible.
+        </p>
+
+        <ul>
+          <li>
+            <strong>Protection of families</strong> against gender based
+            violence (GBV).
+          </li>
+
+          <li>
+            <strong>Protection of children in armed conflict</strong> through
+            monitoring and reporting mechanisms (MRM).
+          </li>
+
+          <li>
+            <strong>Child adoption, foster care, and welfare</strong> by several
+            Chinese provinces.
+          </li>
+
+          <li>
+            <strong>Support for Ukraine refugees</strong> by several EU
+            countries including Hungary and Romania.
+          </li>
+
+          <li>
+            <strong>Support organizations with limited IT resources</strong>
+            with hosted solutions.
+          </li>
+        </ul>
+
+        <div class="keybox">
+          Expanding the mission to new areas grows the community, expands the
+          funding base, and provides services to more people in need.
+        </div>
+      </div>
+
+
+      <div class="slide">
+        <h1>Expanding Mission - Nontraditional Communities</h1>
+
+        <p>
+          The primary sponsors of Primero are constrained from serving certain
+          "markets".
+        </p>
+
+        <ul>
+          <li>
+            <strong>US/Canada</strong> - very little engagement
+          </li>
+
+          <li>
+            <strong>Commercial companies</strong> - supply chain abuses, worker
+            protection more broadly.
+          </li>
+
+          <li>
+            <strong>Broader social service</strong> - substance abuse, mental
+            health, homelessness, immigration rights, ...
+          </li>
+        </ul>
+      </div>
+
+
+      <div class="slide">
+        <h1>Public / Private Partnership &#8212; the Model</h1>
+
+        <dl>
+          <dt>Highly unique and innovative for a UN agency</dt>
+          <dd>A formally sponsored for-profit spin-out &#8212; with explicit
+          permission to reference UNICEF in commercial marketing.</dd>
+
+          <dt>The spin-out</dt>
+          <dd>Salus CM was founded by Primero's original UNICEF architects,
+          replacing erratic grant funding with commercial revenue.</dd>
+
+          <dt>Contributions in kind</dt>
+          <dd>Features built for North American clients flow back to the
+          open-source core. The UN gains private-sector innovation at no cost.</dd>
+        </dl>
+      </div>
+
+
+      <div class="slide">
+        <h1>Public / Private Partnership &#8212; Why It Works</h1>
+
+        <dl>
+          <dt>Self-sustaining SaaS</dt>
+          <dd>Pay-as-you-go subscriptions recover 100% of operating costs &#8212;
+          no perpetual philanthropic funding required.</dd>
+
+          <dt>Agility without capture</dt>
+          <dd>
+            Core engineering responsibility shifts to Salus CM while maintaining
+            a diverse contributor community.
+          </dd>
+
+          <dt>Dual markets, shared core</dt>
+          <dd>
+            UNICEF serves humanitarian deployments globally; Salus CM serves
+            North American nonprofits and social services &#8212; both
+            reinvesting in the same codebase.
+          </dd>
+        </dl>
+      </div>
+
+
+      <div class="slide">
+        <h1>Community and Governance</h1>
+
+        <ul>
+          <li><strong>Primero Network</strong> &#8212; annual implementer convening; prevents fragmentation</li>
+          <li><strong>Public roadmap and issue tracker</strong> &#8212; all decisions made in the open on GitHub</li>
+          <li><strong>Working groups</strong> &#8212; technical, security, policy, localization; open to all</li>
+          <li><strong>Country coordinators</strong> &#8212; local adaptation without forking; changes flow back to core</li>
+          <li><strong>CLA</strong> &#8212; UNICEF holds copyright; ensures contributions can be maintained</li>
+        </ul>
+
+        <div class="keybox">
+          Governance converts a group of funders into a community &#8212;
+          and a community into a sustainable project.
+        </div>
+      </div>
+
+
+      <!-- 24 -->
+      <div class="slide">
+        <h1>The Virtuous Cycle</h1>
+
+        <p>Each element reinforces the others &#8212; and each gap breaks the chain:</p>
+
+        <table>
+          <tr><th>Element</th><th>Enables</th></tr>
+          <tr>
+            <td>Credible steward (UNICEF)</td>
+            <td>Attracts bilateral donors and governments</td>
+          </tr>
+          <tr>
+            <td>DPG status</td>
+            <td>Unlocks DPG-specific funding streams; simplifies procurement</td>
+          </tr>
+          <tr>
+            <td>Diverse funders</td>
+            <td>Funds core development and new modules</td>
+          </tr>
+          <tr>
+            <td>More deployments</td>
+            <td>Real-world feedback; community growth; more country coordinators</td>
+          </tr>
+          <tr>
+            <td>Open governance</td>
+            <td>Prevents fragmentation; builds trust; attracts contributors</td>
+          </tr>
+          <tr>
+            <td>Commercial ecosystem</td>
+            <td>Sustained maintenance; SaaS revenue reinvested in core</td>
+          </tr>
+          <tr>
+            <td>Higher quality core</td>
+            <td>Attracts more deployers &#8594; more funders &#8594; back to top</td>
+          </tr>
+        </table>
+      </div>
+
+
+      <!-- 25 -->
+      <div class="slide">
+        <h1>Summary</h1>
+
+        <ul>
+          <li>
+            <strong>Primero demonstrates that sustainable OSS for social
+            services is achievable</strong> &#8212; but it requires deliberate
+            design, not just good intentions
+          </li>
+          <li>
+            <strong>DPG status is a structural asset</strong> &#8212; it unlocks
+            funding, simplifies procurement, and signals trustworthiness
+            to governments and donors
+          </li>
+          <li>
+            <strong>Institutional stewardship is the foundation</strong> &#8212;
+            UNICEF&#8217;s mission alignment and global reach cannot be
+            replicated by a volunteer community alone
+          </li>
+          <li>
+            <strong>Diverse funding prevents failure modes</strong> &#8212;
+            the 2025 USAID disruption tested Primero&#8217;s model and it held
+          </li>
+          <li>
+            <strong>Public/private partnerships extend reach</strong> &#8212;
+            commercial SaaS brings Primero to smaller NGOs that the core
+            project cannot directly serve
+          </li>
+          <li>
+            <strong>These lessons generalize</strong> &#8212; the model applies
+            to any OSS project serving vulnerable populations
+          </li>
+        </ul>
+      </div>
+
+
+      <!-- 26 -->
+      <div class="slide">
+        <h1>Questions?</h1>
+
+        <div>
+          <p>
+            Slides: <a
+            href="https://github.com/jplejacq-quoininc-com/self-2026-sustainableopensourceforsocialservicesprimero">https://github.com/jplejacq-quoininc-com/self-2026-sustainableopensourceforsocialservicesprimero</a>
+          </p>
+        </div>
+
+        <img class="fr" src="slides-qrcode.svg"
+             style="width:20%; margin-right:0.5em;" alt="Slides QR code" />
+      </div>
+    </div>
+  </body>
+</html>
